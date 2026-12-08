@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kenalan Yuk - Edo Mardani</title>
+
+    <!-- Menghubungkan file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- KARTU UTAMA -->
+    <div class="container">
+
+        <!-- LABEL -->
+        <div class="label">
+            PERSONAL PROFILE
+        </div>
+
+        <!-- JUDUL UTAMA H1 -->
+        <h1>Kenalan Yuk!</h1>
+
+        <p class="subtitle">
+            Selamat datang di halaman profil saya
+        </p>
+
+        <!-- PILIHAN WARNA -->
+        <div class="theme-section">
+
+            <p class="theme-title">
+                Pilih Warna Latar Belakang
+            </p>
+
+            <div class="theme-buttons">
+
+                <button class="color-btn green active"
+                    onclick="ubahWarna('hijau', this)">
+                    Hijau
+                </button>
+
+                <button class="color-btn blue"
+                    onclick="ubahWarna('biru', this)">
+                    Biru
+                </button>
+
+                <button class="color-btn yellow"
+                    onclick="ubahWarna('kuning', this)">
+                    Kuning
+                </button>
+
+                <button class="color-btn cream"
+                    onclick="ubahWarna('krem', this)">
+                    Krem
+                </button>
+
+            </div>
+        </div>
+
+        <!-- FOTO PROFIL -->
+        <div class="photo-wrapper">
+
+            <img
+                src="https://placehold.co/300x300/e9f0ec/287451?text=FOTO"
+                alt="Foto Profil Edo"
+                class="profile-photo"
+                id="fotoProfil"
+            >
+
+        </div>
+
+        <!-- TOMBOL UPLOAD FOTO -->
+        <label for="uploadFoto" class="upload-btn">
+            + Tambahkan Foto Profil
+        </label>
+
+        <input
+            type="file"
+            id="uploadFoto"
+            accept="image/*"
+            onchange="gantiFoto(event)"
+        >
+
+        <!-- NAMA -->
+        <h2>Edo Mardani</h2>
+
+        <p class="identity">
+            Siswa Kelas XI | Pecinta Seni
+        </p>
+
+        <!-- INFORMASI DIRI -->
+        <div class="info">
+
+            <div class="info-box">
+                <span>NAMA</span>
+                <strong>Edo Mardani</strong>
+            </div>
+
+            <div class="info-box">
+                <span>KELAS</span>
+                <strong>XI</strong>
+            </div>
+
+        </div>
+
+        <!-- INFORMASI HOBI -->
+        <div class="info">
+
+            <div class="info-box">
+                <span>HOBI</span>
+                <strong>Bermain Seni</strong>
+            </div>
+
+        </div>
+
+        <!-- DESKRIPSI -->
+        <p class="description">
+            Setiap orang memiliki cerita dan keunikan tersendiri.
+            Teruslah berkarya, belajar hal baru, dan jangan pernah
+            takut untuk mengembangkan potensi diri.
+
+            Karena setiap karya memiliki cerita dan setiap
+            kreativitas adalah cara untuk mengekspresikan diri.
+        </p>
+
+        <!-- TOMBOL PERKENALAN -->
+        <button class="main-btn" onclick="kenalan()">
+            ✦ Klik untuk Berkenalan
+        </button>
+
+        <!-- TEMPAT HASIL PERKENALAN -->
+        <div id="hasil"></div>
+
+        <!-- FOOTER -->
+        <footer>
+            © 2026 | Dibuat dengan semangat dan kreativitas
+        </footer>
+
+    </div>
+
+    <!-- Menghubungkan file JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
